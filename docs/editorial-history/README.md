@@ -22,7 +22,6 @@
 - [Editorial sources and verification record.md](%E6%9D%A5%E6%BA%90%E4%B8%8E%E4%BA%A4%E4%BB%98%E6%A0%B8%E9%AA%8C/Editorial%20sources%20and%20verification%20record.md)
 - [首版来源核验说明.md](%E6%9D%A5%E6%BA%90%E4%B8%8E%E4%BA%A4%E4%BB%98%E6%A0%B8%E9%AA%8C/%E9%A6%96%E7%89%88%E6%9D%A5%E6%BA%90%E6%A0%B8%E9%AA%8C%E8%AF%B4%E6%98%8E.md)
 - [verification-v2.4.0说明.md](%E6%9D%A5%E6%BA%90%E4%B8%8E%E4%BA%A4%E4%BB%98%E6%A0%B8%E9%AA%8C/verification-v2.4.0%E8%AF%B4%E6%98%8E.md)
-- [Lab SEO 关键词采集恢复补丁.md](%E4%BA%A7%E5%93%81%E7%A0%94%E7%A9%B6/Lab%20SEO%20%E5%85%B3%E9%94%AE%E8%AF%8D%E9%87%87%E9%9B%86%E6%81%A2%E5%A4%8D%E8%A1%A5%E4%B8%81.md)
 - [Why would someone's search lead to your page.md](%E6%90%9C%E7%B4%A2%E4%B8%8E%E5%86%85%E5%AE%B9%E5%B7%A5%E4%BD%9C%E6%B5%81/Why%20would%20someone%27s%20search%20lead%20to%20your%20page.md)
 - [中文内容包核验.md](%E6%90%9C%E7%B4%A2%E4%B8%8E%E5%86%85%E5%AE%B9%E5%B7%A5%E4%BD%9C%E6%B5%81/%E4%B8%AD%E6%96%87%E5%86%85%E5%AE%B9%E5%8C%85%E6%A0%B8%E9%AA%8C.md)
 - [Independent content review.md](%E6%90%9C%E7%B4%A2%E4%B8%8E%E5%86%85%E5%AE%B9%E5%B7%A5%E4%BD%9C%E6%B5%81/Independent%20content%20review.md)
@@ -37,4 +36,4 @@
 
 ## 来源与边界
 
-原件由本机 Codex 任务产生，2026-10-31 按内容与原任务迁回项目；交付字节保持不变。原任务、SHA-256 和迁移明细保留在本机整理记录。未补做原研究的在线核源，也不把旧检查结果升级为当前验证。原文若提到未随包保留的临时证据或机器输出，仅视为历史叙述，不能据此重现或宣称验收。
+原件由本机 Codex 任务产生，2026-10-31 按内容与原任务迁回项目；保留原始证据口径；公开版交付记录已去除账户与私人部署信息。原任务、SHA-256 和迁移明细保留在本机整理记录。未补做原研究的在线核源，也不把旧检查结果升级为当前验证。原文若提到未随包保留的临时证据或机器输出，仅视为历史叙述，不能据此重现或宣称验收。
